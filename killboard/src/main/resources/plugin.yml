@@ -1,0 +1,15 @@
+name: KillBoard
+version: 1.0.0
+main: com.rankplugins.killboard.KillBoard
+api-version: '1.21'
+author: you
+description: Top 10 kill ladder with a spawn billboard, rank stealing and name-tag ranks. Supports bots.
+commands:
+  killboard:
+    description: KillBoard main command
+    aliases: [kb, topboard]
+    usage: /kb help
+permissions:
+  killboard.admin:
+    description: Manage ranks, bots and billboards
+    default: op

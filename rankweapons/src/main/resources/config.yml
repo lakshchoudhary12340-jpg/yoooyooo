@@ -1,0 +1,12 @@
+# ===================== RankWeapons =====================
+# Custom textures for the 10 weapons.
+# 1) Upload RankWeapons-Pack.zip somewhere with a DIRECT download link
+#    (GitHub: put it in your repo and use the "raw" link, see README).
+# 2) Paste the link below + the SHA-1 of the zip, then restart the server.
+# While `url` is empty the weapons use normal Minecraft item looks.
+resource-pack:
+  url: ""
+  sha1: "dad802f44407c62573baf2ec12de867d256b97c7"
+  # true = players who decline the pack are kicked (they'd see missing textures otherwise)
+  force: true
+  prompt: "&6Download the legendary weapon textures"

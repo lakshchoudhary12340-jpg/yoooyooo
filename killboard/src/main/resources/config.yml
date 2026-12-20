@@ -1,0 +1,45 @@
+# ===================== KillBoard =====================
+# Colors use & codes.
+title: "&6&l⚔ &e&lTOP 10 WARRIORS &6&l⚔"
+footer: "&7Kill a ranked player to steal their rank!"
+
+# How often (ticks) the billboard + name tags refresh. 20 ticks = 1 second.
+refresh-ticks: 40
+
+# Chat broadcast when ranks change.
+broadcast: true
+messages:
+  steal: "&6&l⚔ &e{killer} &7took rank &6#{rank} &7from &c{victim}&7!"
+  enter: "&6&l⚔ &e{killer} &7entered the Top 10 at &6#{rank}&7!"
+
+# Same killer killing the same victim again within this many seconds gives no rank change (anti farming).
+anti-farm-seconds: 60
+
+# If the Top 10 has empty slots, an unranked player who kills somebody takes the first empty slot.
+free-slot-on-kill: true
+
+# ---------------- Billboard structure (real blocks) ----------------
+# Any block name works. Used when you run /kb board create.
+structure:
+  base: POLISHED_BLACKSTONE_BRICKS   # bottom row
+  border: GOLD_BLOCK                 # frame
+  light: SEA_LANTERN                 # glowing blocks in the frame
+  panel: BLACK_CONCRETE              # dark background the names are written on
+  pillar: POLISHED_BLACKSTONE_BRICKS # side pillars (outer layers)
+  accent: CRYING_OBSIDIAN            # purple dripping accents in the frame
+
+# Floating sparkles above the pillars.
+effects: true
+
+# Rank shown above the head (name tag) and in the tab list.
+tag:
+  enabled: true
+
+# ---------------- Bots (Vex bot plugin etc.) ----------------
+# Any Player entity (real or fake-player bot) already counts automatically.
+# These settings only change how bots are *recognised/labelled* ([BOT] on the board).
+bots:
+  # bots whose name starts with one of these are labelled as bots (lower-case)
+  name-prefixes: ["bot_", "[bot]"]
+  # set to true if your bots are NOT fake players but named mobs (Zombie/Villager with a custom name)
+  count-named-mobs: false

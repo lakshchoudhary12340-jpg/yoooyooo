@@ -1,0 +1,16 @@
+name: RankWeapons
+version: 1.0.0
+main: com.rankplugins.rankweapons.RankWeapons
+api-version: '1.21'
+author: you
+depend: [KillBoard]
+description: Legendary custom weapons for the Top 10 players. Weapons move to the killer when a rank is stolen.
+commands:
+  rankweapons:
+    description: RankWeapons command
+    aliases: [rw]
+    usage: /rw help
+permissions:
+  rankweapons.admin:
+    description: Give/clear event weapons and force a re-sync
+    default: op
